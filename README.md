@@ -1,5 +1,63 @@
-# 💫 About Me:
-Data Science & Machine Learning  | Passionate about data analysis and solving real-world problems.
+# Data Analyst | Machine Learning Enthusiast
+
+*Turning Data into Insights • Analytics • Predictive Modeling*
+
+---
+
+## 👋 About Me
+
+I am a **Data Analyst** passionate about transforming raw data into meaningful insights that support better business decisions.
+
+I work with data analysis, visualization, and predictive modeling, combining analytical thinking with technical skills to solve real-world problems.
+
+I also have a strong foundation in **Machine Learning**, with an interest in developing predictive models and exploring data-driven solutions.
+
+---
+
+## 🛠 Technical Skills
+
+**Data Analysis & Visualization**
+- Microsoft Excel
+- Power BI
+- Data Cleaning & Exploratory Data Analysis (EDA)
+- Data Visualization & Dashboard Development
+
+**Programming & Databases**
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL
+
+**Machine Learning**
+- Supervised & Unsupervised Learning
+- Regression & Classification
+- Feature Engineering & Model Evaluation
+- Scikit-learn
+
+**Tools**
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+
+---
+
+## 🚀 Featured Projects
+
+- **Business Intelligence Dashboards:** Interactive dashboards and KPI-driven business analysis using Power BI.
+- **Data Analysis Projects:** Data cleaning, exploratory analysis, and visualization using Python and SQL.
+- **Machine Learning Projects:** Building and evaluating predictive models to solve real-world problems.
+
+---
+
+## 📚 Currently Learning
+
+Continuously improving my skills in Data Analytics, SQL, Machine Learning, and Business Intelligence.
+
+---
+
+## 🤝 Let's Connect
+
+Open to Data Analyst opportunities, collaborations, and data-driven projects.
+
+
 
 
 ## 🌐 Socials:
